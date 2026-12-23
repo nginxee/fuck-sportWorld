@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.apk.*
+*.dex
+
+# Local config
+local.properties
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs / temp / signing
+*.log
+*.tar.gz
+*.zip
+*.jks
+*.keystore
