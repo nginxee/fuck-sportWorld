@@ -1,6 +1,6 @@
 # fuck-sportWorld
 
-一个以 XX世界APP 为样本，用于 Android Hook 机制与位置/传感器模拟研究的 Xposed 实验模块，聚焦于界面精简、路线数据模拟、本地状态缓存与插件化兼容性探索。
+一个以 运动世界校园APP 为样本进行研究，制作的一个用于 Android Hook 机制与位置/传感器模拟的 Xposed 实验模块，聚焦于界面精简、路线数据模拟、本地状态缓存与插件化兼容性探索。
 
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Xposed API 82+](https://img.shields.io/badge/Xposed%20API-82%2B-7B61FF?style=flat-square)
